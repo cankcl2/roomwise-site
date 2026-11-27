@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cankcl2.github.io/roomwise-site/sitemap.xml

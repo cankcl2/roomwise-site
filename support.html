@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support and FAQ | RoomWise</title>
+  <meta name="description" content="Answers to common questions about RoomWise, the TFSA, RRSP and FHSA room tracker, and how to get help.">
+  <meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1117" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://cankcl2.github.io/roomwise-site/support.html">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RoomWise">
+  <meta property="og:title" content="RoomWise support and FAQ">
+  <meta property="og:description" content="Answers to common questions about RoomWise and how to get help.">
+  <meta property="og:url" content="https://cankcl2.github.io/roomwise-site/support.html">
+  <meta property="og:image" content="https://cankcl2.github.io/roomwise-site/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="RoomWise home"><img src="img/icon.svg" alt="" width="34" height="34">RoomWise</a>
+    <nav aria-label="Main">
+      <a class="hide-sm" href="./#features">Features</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap prose">
+    <h1>Support</h1>
+    <p class="lead">Answers to common questions, and how to reach the developer.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Found a bug, a wrong number or a rule RoomWise gets wrong? Have an idea? Open an issue on GitHub. You need a free GitHub account.</p>
+    <p>
+      <a class="btn" href="https://github.com/cankcl2/roomwise-site/issues/new">Open an issue</a>
+      <a class="btn ghost" href="https://github.com/cankcl2/roomwise-site/issues">See open issues</a>
+    </p>
+    <div class="callout">
+      <p><strong>Issues are public.</strong> Don't post your real amounts, names, SIN or anything from your Notice of Assessment. To report a calculation problem, describe it with round example numbers, and include your phone model and the app version (Settings → About).</p>
+    </div>
+
+    <h2 id="faq">Frequently asked questions</h2>
+
+    <h3>Getting started</h3>
+    <details>
+      <summary>Where do I find my starting room?</summary>
+      <div>
+        <p><strong>TFSA:</strong> sign in to CRA My Account and look for your TFSA contribution room on January 1 of this year. If you don't have it handy, RoomWise can estimate it from your birth year and, if you moved to Canada after 2009, the year you became a resident.</p>
+        <p><strong>RRSP:</strong> use the deduction limit on your latest Notice of Assessment (or in My Account).</p>
+        <p><strong>FHSA:</strong> enter the year you opened your first FHSA. RoomWise works out the room from there.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Why is RoomWise's number different from CRA My Account?</summary>
+      <div>
+        <p>Banks report TFSA and FHSA contributions to CRA after the year ends, so My Account can be months behind what you did this year. RoomWise counts everything you log as soon as you log it. If the two differ, check that every contribution and withdrawal is logged in RoomWise, and use the CRA figure for January 1 as your starting point.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Does RoomWise connect to my bank?</summary>
+      <div>
+        <p>No. You log contributions and withdrawals yourself, so RoomWise never needs a bank login. That also means it can track accounts at several banks together.</p>
+      </div>
+    </details>
+
+    <h3>How room works</h3>
+    <details>
+      <summary>I took money out of my TFSA. When can I put it back?</summary>
+      <div>
+        <p>A TFSA withdrawal comes back as room on January 1 of the next year, not the same day. If you put it back in the same year without enough room, you go over. RoomWise shows what comes back on January 1 on the Room tab, and warns you before you log a contribution that would go over.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What happens if I go over?</summary>
+      <div>
+        <p>CRA charges 1% a month on the highest excess in each month until it is taken out (TFSA and FHSA; for an RRSP, on the part above the $2,000 cushion). RoomWise shows the amount over and the monthly tax, and how much you could put in without going over.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What isn't supported yet?</summary>
+      <div>
+        <p>Home Buyers' Plan and Lifelong Learning Plan repayments, spousal RRSP contributions, fixing an FHSA excess by transferring to an RRSP, and RRSP rules after age 71. The TFSA estimate does not subtract years you lived outside Canada; if that applies to you, use the CRA figure instead.</p>
+      </div>
+    </details>
+
+    <h3>Your data</h3>
+    <details>
+      <summary>How do I move to a new phone?</summary>
+      <div>
+        <p>On the old phone, go to Settings → <em>Back up to a file</em> and save the file somewhere you can reach from the new phone (for example a cloud drive or email). On the new phone, install RoomWise and use Settings → <em>Restore from a file</em>. Before a restore, RoomWise saves a copy of what is on the phone, so it can be undone.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Is my data sent anywhere?</summary>
+      <div>
+        <p>No. Everything stays on your phone. There is no account, no server and no analytics. Files leave your phone only when you export or back up and choose where to send them. See the <a href="privacy.html">privacy policy</a>.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I delete my data?</summary>
+      <div>
+        <p>Delete a person (and everything logged for them) in Settings → People, or delete the app to remove all of its data. There is no copy on a server to delete.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Can I bring in my spreadsheet?</summary>
+      <div>
+        <p>Yes, with Pro: Settings → <em>Import CSV</em>. Export your data with <em>Export CSV</em> to see the columns RoomWise expects.</p>
+      </div>
+    </details>
+
+    <h3>Reminders and settings</h3>
+    <details>
+      <summary>I'm not getting reminders.</summary>
+      <div>
+        <p>Open the Calendar tab and check that the reminder is on (it shows a bell next to the date). Then check that notifications for RoomWise are allowed in your phone's settings. You can change the time of day in Settings → Reminders. Reminders are scheduled on your phone, so they work without an internet connection.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Can I use RoomWise in French?</summary>
+      <div>
+        <p>Yes. RoomWise follows your phone's language, or you can pick English or Français in Settings → Language. Oui, l'application est offerte en français.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What do I get with Pro?</summary>
+      <div>
+        <p>Free: TFSA tracking, over-contribution warnings and the payment calendar. Pro adds RRSP and FHSA, a partner's accounts (household), CSV import and export, and the fingerprint or Face ID lock. Purchases are not available yet; pricing will be announced when RoomWise is in the stores.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Is this financial advice?</summary>
+      <div>
+        <p>No. RoomWise is an independent tool for keeping track of your own numbers. It is not affiliated with the Canada Revenue Agency and does not give financial or tax advice. Always confirm official figures in CRA My Account.</p>
+      </div>
+    </details>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 RoomWise. Not affiliated with the Canada Revenue Agency.</p>
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

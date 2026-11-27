@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoomWise: TFSA, RRSP and FHSA room tracker for Canadians</title>
+  <meta name="description" content="RoomWise tracks your TFSA, RRSP and FHSA contribution room and warns you before a contribution goes over the limit. Private: no account, no bank login, no server.">
+  <meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1117" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://cankcl2.github.io/roomwise-site/">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RoomWise">
+  <meta property="og:title" content="RoomWise: know your room, skip the penalty">
+  <meta property="og:description" content="Track your TFSA, RRSP and FHSA room. RoomWise warns you before a contribution goes over the limit. Everything stays on your phone.">
+  <meta property="og:url" content="https://cankcl2.github.io/roomwise-site/">
+  <meta property="og:image" content="https://cankcl2.github.io/roomwise-site/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RoomWise app showing room left in a TFSA, FHSA and RRSP, and a warning before going over the limit">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="RoomWise home"><img src="img/icon.svg" alt="" width="34" height="34">RoomWise</a>
+    <nav aria-label="Main">
+      <a class="hide-sm" href="#features">Features</a>
+      <a class="hide-sm" href="#pricing">Free and Pro</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">For Canadians · English and French</span>
+        <h1>Know your room.<span class="tail">Skip the penalty.</span></h1>
+        <p class="lead">RoomWise tracks your TFSA, RRSP and FHSA contribution room and tells you <strong>before you save</strong> if a contribution would put you over the limit. No bank login, no account: everything stays on your phone.</p>
+        <div class="stores" aria-label="Download">
+          <span class="store" aria-disabled="true" title="Not in the App Store yet"><span>Coming soon</span><b>App Store</b></span>
+          <span class="store" aria-disabled="true" title="Not on Google Play yet"><span>Coming soon</span><b>Google Play</b></span>
+        </div>
+        <p class="small muted">RoomWise is in development and not in the stores yet.</p>
+      </div>
+      <div class="hero-shots">
+        <div class="phone front"><picture><source srcset="img/dark-room.webp" media="(prefers-color-scheme: dark)"><img src="img/room.webp" width="540" height="1200" alt="Room tab: $12,500 left in a TFSA, $4,000 in an FHSA and $15,500 in an RRSP for 2026, with $3,000 coming back on January 1" fetchpriority="high"></picture></div>
+        <div class="phone back"><img src="img/over-warning.webp" width="540" height="1200" alt="Logging a $15,000 TFSA contribution: a red warning says this puts you $2,500 over and CRA would charge about $25 a month"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Why it matters">
+    <div class="wrap grid">
+      <div class="fact"><div class="num">1% a month</div><p>CRA's tax on the highest TFSA excess in each month, until you take it out.</p></div>
+      <div class="fact"><div class="num">January 1</div><p>When a TFSA withdrawal comes back as room. Put it back the same year and you can go over.</p></div>
+      <div class="fact"><div class="num">Months late</div><p>How far CRA My Account can lag behind, because banks report contributions after the year ends.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>The CRA rules, run on what you log</h2>
+        <p class="lead">Bank apps only see their own accounts and spreadsheets don't warn you. RoomWise adds up every contribution and withdrawal across all your banks and applies the rules for you.</p>
+      </div>
+
+      <div class="feature">
+        <div class="phone"><img src="img/over-warning.webp" width="540" height="1200" loading="lazy" alt="Log movement screen with a warning: this puts you $2,500 over, CRA would charge about $25.00 a month, you can put in $12,500 without going over"></div>
+        <div>
+          <div class="kicker">Warning before you save</div>
+          <h3>See what a contribution does before it happens</h3>
+          <p>Type an amount and RoomWise shows the result right away: how far over it would put you, what CRA would charge each month, and how much still fits.</p>
+          <ul>
+            <li>It asks before saving anything that creates an excess.</li>
+            <li>It also catches edits and deletes that bring an excess back, like removing the withdrawal that fixed one.</li>
+            <li>One tap fills in exactly what still fits.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <div class="phone"><img src="img/tfsa-detail.webp" width="540" height="1200" loading="lazy" alt="TFSA detail: room on January 1, put in and taken out this year, room left now, what comes back on January 1 and the estimate for 2027"></div>
+        <div>
+          <div class="kicker">All three accounts</div>
+          <h3>TFSA, RRSP and FHSA, each with its own rules</h3>
+          <ul>
+            <li><strong>TFSA:</strong> withdrawals come back on January 1, not the same day. A withdrawal that removes an excess does not come back as room.</li>
+            <li><strong>RRSP:</strong> start from your Notice of Assessment, with the $2,000 cushion, a deadline countdown and next year's new room from your income.</li>
+            <li><strong>FHSA:</strong> $8,000 a year, carry-forward of up to $8,000, the $40,000 lifetime limit and the year the account must close.</li>
+            <li>No CRA figure handy? RoomWise can estimate your TFSA room from your birth year and the year you became a resident.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="phone"><img src="img/household.webp" width="540" height="1200" loading="lazy" alt="Household view: $68,500 room left for everyone in 2026, with TFSA, FHSA and RRSP room for Alex and Sam"></div>
+        <div>
+          <div class="kicker">Household</div>
+          <h3>Your partner's room too, side by side</h3>
+          <p>Add a partner and see everyone's room on one screen: the total, each account person by person, and a clear note if anyone is over. Tap a line to open that account.</p>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <div class="phone"><img src="img/calendar.webp" width="540" height="1200" loading="lazy" alt="Calendar: Canada Child Benefit, CPP and OAS, new TFSA room on January 1 and the Groceries and Essentials Benefit, each with a countdown and a bell for reminders"></div>
+        <div>
+          <div class="kicker">Payment calendar</div>
+          <h3>Benefit days and tax deadlines, with reminders</h3>
+          <p>Canada Child Benefit, the Groceries and Essentials Benefit (formerly the GST/HST credit), CPP and OAS, the Canada Workers Benefit advance, the RRSP deadline, tax filing and new TFSA room on January 1.</p>
+          <p>Pick the ones you get. Reminders are scheduled by your phone, at the time you choose.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="private">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Private by design</h2>
+        <p class="lead">Your numbers never leave your phone unless you send them. <a href="privacy.html">Read the privacy policy</a>.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M10 18h4"/></svg></div>
+          <h3>Stays on your phone</h3>
+          <p>No account, no bank login and no server. Data is stored in the app's own storage.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 9 5 9 7a9.6 9.6 0 0 1-2.4 3.4M6.6 6.6C4.3 8 3 10.6 3 12c0 2 4 7 9 7a9.5 9.5 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></div>
+          <h3>No tracking</h3>
+          <p>No analytics, no ads, no crash reporting. Nothing about how you use the app is collected.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+          <h3>Fingerprint or Face ID lock</h3>
+          <p>Keep your numbers private on a shared phone. Your phone checks it; the app never sees it.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+          <h3>Your data, your files</h3>
+          <p>Back up to a file, restore on a new phone, or export to CSV for your spreadsheet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="dark">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Light, dark, English, français</h2>
+        <p class="lead">RoomWise follows your phone's appearance and language, with CELI, REER and CELIAPP in French. Screen-reader labels and contrast-checked colours throughout.</p>
+      </div>
+      <div class="pair">
+        <div class="phone"><img src="img/dark-room.webp" width="540" height="1200" loading="lazy" alt="Room tab in dark mode"></div>
+        <div class="phone"><img src="img/dark-household.webp" width="540" height="1200" loading="lazy" alt="Household view in dark mode"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Free and Pro</h2>
+        <p class="lead">The TFSA tracker and its warnings are free forever. Pro adds the other accounts and the household. Pricing will be announced at launch.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <ul>
+            <li>TFSA room tracking</li>
+            <li>Over-contribution warnings</li>
+            <li>Payment calendar and reminders</li>
+            <li>Backup and restore</li>
+          </ul>
+        </div>
+        <div class="plan pro">
+          <h3>Pro <span class="tag">Everything in Free, plus</span></h3>
+          <ul>
+            <li>RRSP and FHSA</li>
+            <li>Household: your partner's accounts</li>
+            <li>CSV import and export</li>
+            <li>Fingerprint or Face ID lock</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="callout">
+        <p><strong>Information, not advice.</strong> RoomWise is an independent app. It is not affiliated with, endorsed by or connected to the Canada Revenue Agency or the Government of Canada, and it does not give financial or tax advice. Always check your official figures in CRA My Account. Questions? <a href="support.html">Visit support</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 RoomWise. Not affiliated with the Canada Revenue Agency.</p>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="privacy.html#fr" lang="fr">Confidentialité</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
